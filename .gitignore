@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Build e empacotamento (PyInstaller)
+build/
+dist/
+*.exe
+*.zip
+
+# Drivers locais do Microsoft Edge (baixados em tempo de execução ou adicionados localmente)
+drivers/
+msedgedriver.exe
+
+# Dados e arquivos gerados pelo AutomatiSEI (evita publicar processos reais)
+processos_mg/
+processos_bloco_mg.csv
+processos_acompanhamento.csv
+relatorio_download.csv
+*.pdf
+
+# Variáveis de ambiente e logs
+.env
+.env.*
+*.log
+*.tmp
+
+# IDEs e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
